@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gia Sư AI Mini Cho Bé</title>
+<style>
+*{box-sizing:border-box;font-family:system-ui,sans-serif}body{margin:0;background:#e8f6ff;color:#123;padding:16px 16px 90px}
+h1{font-size:28px;margin:8px 0;color:#0756c9}.slogan{color:#d43d2a;font-weight:700}
+.note{background:#fff3c4;border-radius:16px;padding:14px;font-size:18px;margin:14px 0}
+.wheel{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{border:0;border-radius:18px;padding:20px 10px;font-size:19px;font-weight:700;color:#fff;cursor:pointer}
+.toan{background:#1e88e5}.van{background:#e53935}.anh{background:#43a047}.khtn{background:#8e24aa}.su{background:#fb8c00;grid-column:1/3}
+.big{width:100%;background:#e53935;margin-top:16px;font-size:22px}
+.guide{width:100%;background:#1e88e5;margin-top:12px}
+.logo{width:96px;height:96px;object-fit:contain}
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #ddd}
+</style></head><body>
+<img class="logo" src="logo.png" alt="Gia Sư AI Mini Cho Bé">
+<h1>GIA SƯ AI MINI CHO BÉ</h1><div class="slogan">Học thông minh – Vững tương lai</div>
+<div class="note">Bé được hỏi miễn phí <b>50 câu</b> mỗi ngày. Hỏi hết 50 câu thì mai bé vào hỏi tiếp nhé!</div>
+<h2>Chọn môn học</h2>
+<div class="wheel">
+<button class="toan" onclick="openVietBot('Toán')">📐 Toán</button>
+<button class="van" onclick="openVietBot('Tiếng Việt / Văn')">📖 Tiếng Việt / Văn</button>
+<button class="anh" onclick="openVietBot('Tiếng Anh')">🇬🇧 Tiếng Anh</button>
+<button class="khtn" onclick="openVietBot('Khoa học tự nhiên')">🧪 Khoa học tự nhiên</button>
+<button class="su" onclick="openVietBot('Lịch sử / Địa lý')">🌍 Lịch sử / Địa lý</button>
+</div>
+<button class="big" onclick="openVietBot('')">⚡ Hỏi bài ngay</button>
+<button class="guide" onclick="alert('Chọn môn, app mở VietBot đúng thầy cô bộ môn. Bé úp ảnh bài tập và hỏi trực tiếp trong VietBot nhé!')">? Hướng dẫn kết nối</button>
+<h2>Gói phí</h2><p>🎁 Miễn phí 50 câu/ngày · 👑 Gói trả phí mở thêm lượt hỏi + thêm môn (khoan khóa, bản test mở hết)</p>
+<nav><span>🏠 Trang chủ</span><span>📚 Môn học</span><span>👑 Gói phí</span><span>👤 Cá nhân</span></nav>
+<script>
+function openVietBot(mon){
+  // App chỉ mở VietBot; trao đổi trực tiếp trên giao diện VietBot.
+  // Rule/agent thầy cô bộ môn do MCP Hub train, người dùng chọn đúng môn.
+  location.href='https://web.vietbot.vn/';
+}
+</script></body></html>
