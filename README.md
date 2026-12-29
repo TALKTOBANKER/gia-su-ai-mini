@@ -10,3 +10,28 @@ bộ môn được train qua MCP Hub, người dùng chọn đúng rule/agent đ
 - Khoan khóa gói phí, bản test mở hết. Test ok mới nâng cấp khóa sau.
 - Xuất bản vẫn dùng tên/chữ ký cũ, không tạo app mới.
 - Không bài mẫu, không số mẫu, không AI gắn khóa trong app.
+
+## Bộ nhớ local trên máy khách (28/12)
+- App lưu trên máy khách: lớp, môn, bài đã học, điểm yếu, tóm tắt buổi học. Không lưu trên máy chủ chị.
+- Khi bé hỏi, app gửi kèm tóm tắt ngắn qua MCP để bot nhớ ngữ cảnh.
+- Bé xóa được bộ nhớ trong app.
+
+## Cô giáo Titi Gemini (28/12)
+- Trang chủ 2 nút: Hỏi VietBot, Hỏi cô giáo Titi.
+- Vẫn chọn role môn học, chọn trình độ cho Titi như VietBot.
+- Titi có gọi giọng như VietBot, khung chat, chụp camera, đính kèm tài liệu.
+- Chỉ gửi ảnh/file khi user gửi, AI tự tạo khi user yêu cầu.
+- Quy định trong app, lưu ngữ cảnh bộ nhớ local trên máy khách.
+- Không khóa phí, hết lượt thông báo cho user.
+- Khóa Gemini gắn phía máy chủ, không gắn trong app, không ghi khóa vào repo.
+
+## Role Tiếng Anh Titi luyện nói 20 phút
+- 3 phút kể chuyện trong ngày, 12 phút nhập vai tình huống thật, 5 phút sửa 3 câu rồi nói lại.
+- Titi trả lời ngắn 2-3 câu, mỗi lượt hỏi 1 câu, không chen ngang, cuối buổi mới sửa lỗi.
+- Lưu 3 lỗi, 3 cụm từ, 3 câu mở chuyện vào bộ nhớ local để buổi sau ôn.
+
+## Kế hoạch server trung gian Titi (chị chốt 29/12/2026)
+- Hiện server trung gian của mình chưa xây xong. Trước mắt xây kết nối Gemini Live thật cho khách trải nghiệm cô giáo Titi, không giới hạn phút trong app vì đang test thực tế, chưa bán.
+- Khi Gemini Live gắn ok, chạy tốt, lấy đó làm chuẩn cơ bản cho trải nghiệm gọi hai chiều real-time.
+- Sau này chị xây server trung gian của mình giống Gemini Live để gắn vào app thay Gemini; app giữ chuẩn kết nối của mình, chỉ đổi phía sau server.
+- Thông tin server tương lai cần có để gắn được vào app: địa chỉ WebSocket wss của mình; xác thực phiên bằng token ngắn hạn cấp từ server, không gắn khóa gốc trong app; gói bắt đầu phiên gồm lớp, môn/role, trình độ, tóm tắt bộ nhớ local, quy định an toàn; âm thanh vào PCM 16-bit 16kHz gửi theo mẩu nhỏ liên tục; âm thanh ra PCM 16-bit 24kHz phát ngay khi nhận; chữ phụ đề hai chiều; chen ngang được khi bé nói lúc cô giáo đang nói; gửi ảnh/file chỉ khi user bấm Gửi kèm xác nhận đã nhận; trạng thái đang nghe/đang nghĩ/đang nói/lỗi hết lượt; heartbeat, mất mạng nối lại phiên, kết thúc phiên rõ ràng; phiên bản giao thức để app cũ vẫn nối được.
