@@ -35,3 +35,11 @@ bộ môn được train qua MCP Hub, người dùng chọn đúng rule/agent đ
 - Khi Gemini Live gắn ok, chạy tốt, lấy đó làm chuẩn cơ bản cho trải nghiệm gọi hai chiều real-time.
 - Sau này chị xây server trung gian của mình giống Gemini Live để gắn vào app thay Gemini; app giữ chuẩn kết nối của mình, chỉ đổi phía sau server.
 - Thông tin server tương lai cần có để gắn được vào app: địa chỉ WebSocket wss của mình; xác thực phiên bằng token ngắn hạn cấp từ server, không gắn khóa gốc trong app; gói bắt đầu phiên gồm lớp, môn/role, trình độ, tóm tắt bộ nhớ local, quy định an toàn; âm thanh vào PCM 16-bit 16kHz gửi theo mẩu nhỏ liên tục; âm thanh ra PCM 16-bit 24kHz phát ngay khi nhận; chữ phụ đề hai chiều; chen ngang được khi bé nói lúc cô giáo đang nói; gửi ảnh/file chỉ khi user bấm Gửi kèm xác nhận đã nhận; trạng thái đang nghe/đang nghĩ/đang nói/lỗi hết lượt; heartbeat, mất mạng nối lại phiên, kết thúc phiên rõ ràng; phiên bản giao thức để app cũ vẫn nối được.
+- Chị chốt 29/12 sau test máy thật: Titi đơn giản như VietBot, chỉ khung chat + gọi hiện text phụ đề hai chiều, gửi ảnh/file trả lời ngay trên khung chat, bỏ nhiều chức năng thừa hiện tại. Thống nhất đủ lỗi rồi mới gửi một prompt full sửa tất cả, không sửa lẻ.
+- Chị chốt 29/12: chọn lớp/môn/role ở trang chủ bên ngoài luôn, vào khung chat Titi/VietBot không chọn lại role trong khung chat.
+
+## Thống nhất sửa Titi đơn giản như VietBot (29/12/2026)
+- Chọn lớp/môn/role ở trang chủ bên ngoài; vào khung chat không chọn lại.
+- Một khung chat duy nhất: chat chữ, nút gọi, call hiện text phụ đề tiếng Việt hai chiều, giấu thinking tiếng Anh.
+- Gửi ảnh/file trả lời ngay trên khung chat; ảnh nén đúng định dạng/dung lượng trước khi gửi, lỗi báo rõ nguyên nhân.
+- Loa ngoài to, tăng gain chống vỡ; ẩn bàn phím khi gọi; xóa banner lỗi cũ; bỏ chức năng thừa.
