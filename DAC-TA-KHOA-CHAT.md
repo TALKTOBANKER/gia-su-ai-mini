@@ -37,7 +37,7 @@ Trang Cài đặt chỉ chứa:
 - Không bài/câu/số mẫu.
 
 ## 6. Mini game và quản lý giờ học
-- Mini game: bé chat học trước, Gemini dựa nội dung chat/kết quả học tự phác thảo + prompt theo MCP skill, bé chọn mô hình mẫu chơi ngay, đúng lớp/môn.
+- **Mục Mini game chỉ là nơi chơi các mini game do Gemini đã tạo sẵn:** lưu danh sách game Gemini đã tạo cho bé (tên game, môn/lớp, ngày tạo), bé mở mục Mini game bấm game trong danh sách chơi ngay/chơi lại. **KHÔNG cho bé tạo game: bỏ nút tạo mini game phía bé**, bé không nhập yêu cầu/chủ đề/prompt tạo game, không chọn mô hình mẫu để tạo game trong mục này.
 - Quản lý giờ học: 1 app vai trò Phụ huynh/Bé mã gia đình 1-1 hoặc 1-2, PIN phụ huynh, bé xin thêm giờ phụ huynh duyệt/từ chối trong app, bỏ Zalo hoàn toàn. App chỉ nhắc hết giờ/báo cáo, chặn cứng YouTube/app bằng Family Link miễn phí của Google hướng dẫn phụ huynh cài riêng, không hứa app tự chặn được.
 
 ## 7. Đóng gói

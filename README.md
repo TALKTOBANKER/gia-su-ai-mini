@@ -46,8 +46,9 @@ bộ môn được train qua MCP Hub, người dùng chọn đúng rule/agent đ
 - Chị chốt 29/12 phương án lai: server trung gian của chị là chuẩn cố định, việc nhẹ AI local free, việc khó/giọng/ảnh gọi AI mạng; app không sửa khi đổi backend. Đề xuất server local thử RK3576 8GB, thiết bị bé Android, KidGuard nhẹ trong app, phụ huynh trong app, bỏ Zalo.
 
 ## Nhắc mai 2026-12-30 trước khi làm Aistudio
-Chị dặn 2026-12-29 23:17: đóng Aistudio, mai nhắc lại trước khi làm. Bản app chờ fix HTTP 400 gửi ảnh/file/mini game, mini game Titi tự thiết kế theo nội dung chat/kết quả học, app tự nén ảnh mọi máy. Không gửi prompt khi chưa nhắc chị.
+Chị dặn 2026-12-29 23:17: đóng Aistudio, mai nhắc lại trước khi làm. Bản app chờ fix HTTP 400 gửi ảnh/file, app tự nén ảnh mọi máy. Mini game theo chốt mới: chỉ chơi game Gemini đã tạo sẵn, không cho bé tạo. Không gửi prompt khi chưa nhắc chị.
 
 
 ## Đặc tả khóa chặt chốt chị 30/12/2026 19:04
 Xem `DAC-TA-KHOA-CHAT.md` (chuẩn thắng, thay chốt 17:44): bỏ hologram trang hướng dẫn mở đầu; giữ nguyên trang chủ như cũ, mở app vô trang chủ; bỏ ba chấm/menu các màn hình mở rộng; bỏ chỗ cô giáo Titi sẵn sàng ở trang chủ. Trang Cài đặt chỉ chứa cài vai trò, khóa API Gemini cho khách tự gắn, gói phí — còn lại bỏ. Quy tắc sử dụng bỏ khỏi trang chủ, nằm trong trang Hướng dẫn thuộc khu Cài đặt. Trang Hướng dẫn có cả nghe và text đủ 7 bước: mỗi bước hiện text đầy đủ kèm giọng đọc khớp nội dung, nút Nghe hướng dẫn phát giọng, text vẫn hiện để đọc khi không nghe; xóa ghi chú giọng Bảo Ngọc/mọi ghi chú, chỉ ghi nút Nghe hướng dẫn, không ghi tên giọng. Không trang đăng nhập/thông báo. Xóa API key của chị khỏi mọi file/repo/app spec, không key cứng, không ghi giá trị key. Titi Gemini/Toto VietBot riêng, gửi ảnh qua proxy, mini game, quản lý giờ học, khoan khóa, không Publish.
+- Mục Mini game chỉ là nơi chơi các mini game do Gemini đã tạo sẵn: lưu danh sách game đã tạo (tên, môn/lớp, ngày tạo), bé bấm game trong danh sách chơi ngay/chơi lại. KHÔNG cho bé tạo game, bỏ nút tạo mini game phía bé.
