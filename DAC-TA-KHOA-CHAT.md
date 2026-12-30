@@ -31,7 +31,8 @@ Trang Cài đặt chỉ chứa:
 - Xóa API key của chị khỏi mọi file/repo/app spec. Không ghi giá trị key ở bất cứ đâu, không key cứng trong app.
 
 ## 5. Ảnh / tài liệu / camera / gọi Live
-- Lỗi thật máy chị: HTTP 400 "User location is not supported for the API use" khi gọi trực tiếp. Đường gửi ảnh/tài liệu/camera/chat/mini game phải qua server trung gian/proxy vùng Gemini hỗ trợ hoặc key khách qua đường hợp lệ, app tự nén ảnh mọi máy giữ chữ rõ, tự đổi JPEG/PNG, PDF lớn báo giới hạn/chia nhỏ, người dùng chỉ chụp/chọn bấm Gửi, lỗi báo đúng nguyên nhân.
+- Lỗi thật máy chị: HTTP 400 "User location is not supported for the API use" khi gọi trực tiếp, và app văng khi gọi Gemini. Đường gọi Gemini DUY NHẤT là proxy `https://titi-proxy.cygnus-gia-su.workers.dev` cho chữ/ảnh/tài liệu/camera/mini game/gọi thoại Live. Xóa sạch code gọi thẳng `generativelanguage.googleapis.com` cũ, không để hai đường song song. App tự nén ảnh mọi máy dưới 1 MB giữ chữ rõ, tự đổi JPEG/PNG, PDF lớn báo giới hạn/chia nhỏ, người dùng chỉ chụp/chọn bấm Gửi, lỗi báo đúng nguyên nhân bằng tiếng Việt trong app, tuyệt đối không crash/văng ra màn hình chính.
+- MCP Hub 25 công cụ là hạ tầng phía sau chính thức (`gia-su-mcp` cho VietBot/Toto, `gia-su-mcp-web` cho web/app), ẩn khỏi giao diện, không ghi chú kỹ thuật/MCP/token trên giao diện.
 - Gõ chữ thường không HTTP 400, tự rút gọn lịch sử dài/công thức. Công thức hiện đẹp (A+B)² = A² + 2AB + B², không mã thô.
 - Gọi Titi Live không văng app ra màn hình chính, rớt tự nối lại giữ ngữ cảnh, phụ đề Việt hai chiều, giấu thinking tiếng Anh.
 - Không bài/câu/số mẫu.
