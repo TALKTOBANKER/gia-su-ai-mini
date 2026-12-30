@@ -19,9 +19,10 @@ Trang Cài đặt chỉ chứa:
 - Còn lại bỏ khỏi trang Cài đặt.
 - Quy tắc sử dụng bỏ khỏi trang chủ, nằm trong trang Hướng dẫn thuộc khu Cài đặt (mục 3).
 
-## 3. Trang Hướng dẫn
-- Chứa các hướng dẫn sử dụng, quy tắc sử dụng và giọng đọc đủ 7 bước.
-- Xóa ghi chú giọng Bảo Ngọc và mọi ghi chú tương tự. Chỉ ghi nút **Nghe hướng dẫn**.
+## 3. Trang Hướng dẫn — có nghe và text
+- Chứa các hướng dẫn sử dụng, quy tắc sử dụng, và **cả nghe lẫn text đủ 7 bước**: mỗi bước hiện text hướng dẫn đầy đủ trên trang, kèm giọng đọc của bước đó.
+- Nút **Nghe hướng dẫn** phát giọng đọc; text 7 bước vẫn hiện để đọc khi không nghe. Nghe và text khớp nội dung từng bước, không bước nào chỉ có nghe thiếu text hay chỉ có text thiếu nghe.
+- Xóa ghi chú giọng Bảo Ngọc và mọi ghi chú tương tự. Chỉ ghi nút **Nghe hướng dẫn**, không ghi tên giọng/ghi chú giọng nào trên giao diện.
 - Không ghi chú kỹ thuật/MCP trên giao diện, chỉ hướng dẫn đơn giản cho phụ huynh/bé.
 
 ## 4. Titi / Toto — tách riêng tuyệt đối
