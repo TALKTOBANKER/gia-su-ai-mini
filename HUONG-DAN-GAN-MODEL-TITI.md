@@ -3,8 +3,8 @@
 Chị chốt 30/12/2026: gắn vào bản APP (không phải bản web). Phải hỏi chị trước khi gửi prompt Aistudio.
 
 ## Vị trí gắn
-1. Trang chủ app: model cô Titi 3D vẫy tay chào giống ảnh `mau-model-titi/trang-chu-titi-vay-tay.jpg`, kèm thẻ "Cô Titi hướng dẫn bé" 6 bước, bấm Nghe là phát giọng Bảo Ngọc từng bước, có dừng/trước/tiếp, chạm từng tính năng nghe riêng.
-2. Trang Cài đặt: model Titi hiệu ứng hologram giống ảnh `mau-model-titi/cai-dat-titi-hologram.jpg` — chỉ lấy model + hiệu ứng, không lấy cả màn hình. Kèm nút nghe hướng dẫn cài đặt (hd_7).
+1. Trang chủ app: model cô Titi vẫy tay giống ảnh `mau-model-titi/trang-chu-titi-vay-tay.jpg`, chữ chào trọn không cắt, lớp/môn/vai trò chọn ở ngoài. Trang chủ KHÔNG có thẻ hướng dẫn.
+2. Trang Cài đặt: hologram đúng ảnh `mau-model-titi/cai-dat-titi-hologram.jpg` (chỉ model+hiệu ứng), thẻ hướng dẫn 6 bước + Bảo Ngọc hd_1..hd_7 + gói phí CHỈ ở Cài đặt. Không dùng lẫn ảnh vẫy tay/hologram.
 3. Không ghi chú kỹ thuật/MCP/API key trên giao diện; chỉ hướng dẫn sử dụng đơn giản. Titi = Gemini riêng, Thầy Toto = VietBot riêng, không lẫn.
 
 ## Giọng Bảo Ngọc phandonggiang (thu 30/12/2026)
@@ -18,3 +18,6 @@ Chị chốt 30/12/2026: gắn vào bản APP (không phải bản web). Phải 
 
 ## Đóng gói
 Aistudio lấy từ repo này đóng gói bản app: giữ nguyên package cũ, chỉ tăng versionCode, không khóa tính năng/gói phí, không Publish (chị tự xuất bản, test máy thật). Hỏi chị trước khi gửi prompt.
+
+
+Chuẩn khóa chặt: xem `DAC-TA-KHOA-CHAT.md` (30/12/2026) — thắng mọi file cũ khi mâu thuẫn.

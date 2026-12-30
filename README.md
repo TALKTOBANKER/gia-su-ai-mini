@@ -43,3 +43,11 @@ bộ môn được train qua MCP Hub, người dùng chọn đúng rule/agent đ
 - Một khung chat duy nhất: chat chữ, nút gọi, call hiện text phụ đề tiếng Việt hai chiều, giấu thinking tiếng Anh.
 - Gửi ảnh/file trả lời ngay trên khung chat; ảnh nén đúng định dạng/dung lượng trước khi gửi, lỗi báo rõ nguyên nhân.
 - Loa ngoài to, tăng gain chống vỡ; ẩn bàn phím khi gọi; xóa banner lỗi cũ; bỏ chức năng thừa.
+- Chị chốt 29/12 phương án lai: server trung gian của chị là chuẩn cố định, việc nhẹ AI local free, việc khó/giọng/ảnh gọi AI mạng; app không sửa khi đổi backend. Đề xuất server local thử RK3576 8GB, thiết bị bé Android, KidGuard nhẹ trong app, phụ huynh trong app, bỏ Zalo.
+
+## Nhắc mai 2026-12-30 trước khi làm Aistudio
+Chị dặn 2026-12-29 23:17: đóng Aistudio, mai nhắc lại trước khi làm. Bản app chờ fix HTTP 400 gửi ảnh/file/mini game, mini game Titi tự thiết kế theo nội dung chat/kết quả học, app tự nén ảnh mọi máy. Không gửi prompt khi chưa nhắc chị.
+
+
+## Đặc tả khóa chặt 30/12/2026
+Xem `DAC-TA-KHOA-CHAT.md`: trang chủ không thẻ hướng dẫn, hướng dẫn+gói phí chỉ Cài đặt, hologram Cài đặt/vẫy tay trang chủ không lẫn, ảnh/file/camera qua proxy titi-proxy vùng Gemini hỗ trợ, gọi Live không văng app tự nối lại.
